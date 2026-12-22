@@ -17,7 +17,9 @@
     h2 { margin:0 0 14px; font-size:1.35rem; letter-spacing:-.02em; }
     .projects { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
     .card { display:flex; flex-direction:column; min-height:230px; background:rgba(18,35,33,.88); border:1px solid var(--line); border-radius:16px; padding:22px; }
-    .card h3 { margin:0 0 8px; font-size:1.18rem; }
+    .app-heading { display:flex; align-items:center; gap:14px; margin-bottom:12px; }
+    .app-icon { width:76px; height:76px; flex:0 0 76px; object-fit:cover; border-radius:17px; border:1px solid var(--line); box-shadow:0 5px 18px rgba(0,0,0,.24); }
+    .app-heading h3 { margin:0; font-size:1.12rem; line-height:1.25; }
     .card p { margin:.25rem 0; color:var(--muted); }
     .status { display:inline-flex; align-self:flex-start; margin:0 0 14px; padding:3px 10px; border-radius:999px; font-size:.76rem; font-weight:650; letter-spacing:.02em; }
     .available { color:#bfe4cb; background:rgba(76,150,103,.17); border:1px solid rgba(126,190,145,.24); }
@@ -40,7 +42,7 @@
     <div class="section-label">Apps</div>
     <div class="projects">
       <article class="card">
-        <h3>The X-Files Episode Guide</h3>
+        <div class="app-heading"><img class="app-icon" src="assets/xfiles-icon.jpg" alt="The X-Files Episode Guide app icon"><h3>The X-Files Episode Guide</h3></div>
         <span class="status available">Available</span>
         <p>An independent, unofficial fan-made episode guide for exploring all 218 television episodes, keeping track of watched episodes, saving favourites and rating each episode.</p>
         <p>This project is not affiliated with, endorsed by, or connected to the creators or rights holders of The X-Files.</p>
@@ -48,14 +50,14 @@
       </article>
 
       <article class="card">
-        <h3>Packwise</h3>
+        <div class="app-heading"><img class="app-icon" src="assets/packwise-icon.jpg" alt="Packwise app icon"><h3>Packwise</h3></div>
         <span class="status soon">Coming soon</span>
         <p>A practical packing-list companion for camping and hiking. Organise your gear, prepare for different activities and keep track of what to bring.</p>
         <div class="links"><a href="privacy/packwise.html">Privacy Policy</a></div>
       </article>
 
       <article class="card">
-        <h3>Camp Log</h3>
+        <div class="app-heading"><div class="app-icon" aria-hidden="true" style="display:grid;place-items:center;background:rgba(169,200,182,.08);color:#a9c8b6;font-size:1.6rem">⌁</div><h3>Camp Log</h3></div>
         <span class="status soon">Coming soon</span>
         <p>A simple way to record camping trips, keep notes and remember your time outdoors.</p>
         <div class="links"><a href="privacy/camplog.html">Privacy Policy · in preparation</a></div>
@@ -65,7 +67,7 @@
     <div class="section-label">Games &amp; projects</div>
     <div class="projects">
       <article class="card">
-        <h3>OUTPOST 30</h3>
+        <div class="app-heading"><img class="app-icon" src="assets/outpost30-icon.jpg" alt="OUTPOST 30 game icon"><h3>OUTPOST 30</h3></div>
         <span class="status soon">Coming soon</span>
         <p>A survival game set at an isolated polar research station, where keeping the outpost running is essential to making it through the long, hostile season.</p>
         <div class="links"><a href="privacy/outpost30.html">Privacy Policy · in preparation</a></div>
