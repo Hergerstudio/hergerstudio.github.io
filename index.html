@@ -3,42 +3,84 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="HergerStudio — independent app projects.">
-  <title>HergerStudio</title>
+  <meta name="description" content="HergerStudio — independent apps, games and digital projects.">
+  <meta name="theme-color" content="#0b1716">
+  <title>HergerStudio — Independent App Development</title>
   <style>
-    :root { color-scheme: dark; --bg:#0b1716; --panel:#122321; --text:#e8eeea; --muted:#a8b8b0; --accent:#8cae9c; }
+    :root { color-scheme: dark; --bg:#0b1716; --panel:#122321; --text:#e8eeea; --muted:#a8b8b0; --accent:#a9c8b6; --line:rgba(180,210,194,.14); }
     * { box-sizing:border-box; }
     body { margin:0; min-height:100vh; background:radial-gradient(ellipse at 50% 0%, #1c3932 0, var(--bg) 58%); color:var(--text); font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif; }
-    main { width:min(760px, calc(100% - 36px)); margin:0 auto; padding:76px 0 48px; }
-    .eyebrow { color:var(--accent); letter-spacing:.18em; text-transform:uppercase; font-size:.78rem; }
+    main { width:min(820px, calc(100% - 36px)); margin:0 auto; padding:76px 0 42px; }
+    .eyebrow { color:var(--accent); letter-spacing:.18em; text-transform:uppercase; font-size:.76rem; }
     h1 { font-size:clamp(2.6rem, 8vw, 4.5rem); line-height:1.05; margin:.35rem 0 0; letter-spacing:-.05em; }
     .intro { color:var(--muted); font-size:1.12rem; margin:1rem 0 2.8rem; }
-    section { background:rgba(18,35,33,.88); border:1px solid rgba(180,210,194,.13); border-radius:16px; padding:24px; margin:18px 0; }
-    h2 { margin:0 0 8px; font-size:1.25rem; }
-    p { margin:.45rem 0; }
+    h2 { margin:0 0 14px; font-size:1.35rem; letter-spacing:-.02em; }
+    .projects { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    .card { display:flex; flex-direction:column; min-height:230px; background:rgba(18,35,33,.88); border:1px solid var(--line); border-radius:16px; padding:22px; }
+    .card h3 { margin:0 0 8px; font-size:1.18rem; }
+    .card p { margin:.25rem 0; color:var(--muted); }
+    .status { display:inline-flex; align-self:flex-start; margin:0 0 14px; padding:3px 10px; border-radius:999px; font-size:.76rem; font-weight:650; letter-spacing:.02em; }
+    .available { color:#bfe4cb; background:rgba(76,150,103,.17); border:1px solid rgba(126,190,145,.24); }
+    .soon { color:#d5d8b2; background:rgba(166,157,83,.13); border:1px solid rgba(190,181,106,.2); }
+    .links { display:flex; flex-wrap:wrap; gap:14px; margin-top:auto; padding-top:18px; font-size:.92rem; }
     a { color:#c0d8c9; text-underline-offset:3px; }
-    footer { color:var(--muted); font-size:.88rem; margin-top:32px; }
+    .section-label { margin:34px 0 14px; color:var(--accent); font-size:.76rem; letter-spacing:.16em; text-transform:uppercase; }
+    .about { margin-top:28px; background:rgba(18,35,33,.65); border:1px solid var(--line); border-radius:16px; padding:22px; }
+    .about p { color:var(--muted); margin:.35rem 0; }
+    footer { display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; color:var(--muted); font-size:.88rem; margin-top:30px; }
+    @media (max-width:600px) { main { padding-top:54px; } .projects { grid-template-columns:1fr; } .card { min-height:0; } }
   </style>
 </head>
 <body>
   <main>
     <div class="eyebrow">Independent app development</div>
     <h1>HergerStudio</h1>
-    <p class="intro">Small, carefully made apps and independent projects.</p>
+    <p class="intro">Small, carefully made apps, games and independent projects.</p>
 
-    <section>
-      <h2>The X-Files Episode Guide</h2>
-      <p>An independent, unofficial fan-made episode guide for exploring all 218 television episodes, keeping track of watched episodes, saving favourites and rating each episode.</p>
-      <p>This project is not affiliated with, endorsed by, or connected to the creators or rights holders of The X-Files.</p>
+    <div class="section-label">Apps</div>
+    <div class="projects">
+      <article class="card">
+        <h3>The X-Files Episode Guide</h3>
+        <span class="status available">Available</span>
+        <p>An independent, unofficial fan-made episode guide for exploring all 218 television episodes, keeping track of watched episodes, saving favourites and rating each episode.</p>
+        <p>This project is not affiliated with, endorsed by, or connected to the creators or rights holders of The X-Files.</p>
+        <div class="links"><a href="privacy/xfiles.html">Privacy Policy</a></div>
+      </article>
+
+      <article class="card">
+        <h3>Packwise</h3>
+        <span class="status soon">Coming soon</span>
+        <p>A practical packing-list companion for camping and hiking. Organise your gear, prepare for different activities and keep track of what to bring.</p>
+        <div class="links"><a href="privacy/packwise.html">Privacy Policy · in preparation</a></div>
+      </article>
+
+      <article class="card">
+        <h3>Camp Log</h3>
+        <span class="status soon">Coming soon</span>
+        <p>A simple way to record camping trips, keep notes and remember your time outdoors.</p>
+        <div class="links"><a href="privacy/camplog.html">Privacy Policy · in preparation</a></div>
+      </article>
+    </div>
+
+    <div class="section-label">Games &amp; projects</div>
+    <div class="projects">
+      <article class="card">
+        <h3>OUTPOST 30</h3>
+        <span class="status soon">Coming soon</span>
+        <p>A survival game set at an isolated polar research station, where keeping the outpost running is essential to making it through the long, hostile season.</p>
+        <div class="links"><a href="privacy/outpost30.html">Privacy Policy · in preparation</a></div>
+      </article>
+    </div>
+
+    <section class="about">
+      <h2>About HergerStudio</h2>
+      <p>HergerStudio is an independent studio creating thoughtfully made apps, games and digital tools.</p>
     </section>
 
-    <section>
-      <h2>Privacy</h2>
-      <p>The X-Files Episode Guide works offline. Ratings, favourites and watched-episode status are stored locally on your device. The app does not use advertising or analytics services and does not transmit this information to HergerStudio.</p>
-      <p><a href="privacy.html">Read the full Privacy Policy</a></p>
-    </section>
-
-    <footer>© 2026 HergerStudio</footer>
+    <footer>
+      <span>© 2026 HergerStudio</span>
+      <a href="https://github.com/Hergerstudio">Contact &amp; support</a>
+    </footer>
   </main>
 </body>
 </html>
